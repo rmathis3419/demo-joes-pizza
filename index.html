@@ -19,6 +19,8 @@
     }
   </script>
   <style>
+    [id] { scroll-margin-top: 5rem; }
+    @media (max-width: 767px) { [id] { scroll-margin-top: 8rem; } }
     .menu-item:hover { transform: translateY(-2px); }
   </style>
 </head>
@@ -28,7 +30,7 @@
   <nav class="bg-white shadow-sm sticky top-0 z-50">
     <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
       <a href="#" class="flex items-center gap-3">
-        <img src="assets/logo.png" alt="Mama Rosa's Kitchen" class="h-10 w-10 rounded-full object-cover">
+        <img src="assets/logo.svg" alt="Mama Rosa's Kitchen" class="h-10 w-10 rounded-full object-cover">
         <span class="font-bold text-xl text-primary">Mama Rosa's Kitchen</span>
       </a>
       <div class="hidden md:flex gap-6 text-sm font-medium">
@@ -40,6 +42,13 @@
       <a href="tel:(555) 123-4567" class="bg-primary text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-primary-dark transition">
         Call Us
       </a>
+    </div>
+    <!-- Phone menu -->
+    <div class="md:hidden flex justify-around border-t px-4 py-3 text-sm font-medium">
+      <a href="#menu" class="hover:text-primary transition">Menu</a>
+      <a href="#about" class="hover:text-primary transition">About</a>
+      <a href="#hours" class="hover:text-primary transition">Hours</a>
+      <a href="#contact" class="hover:text-primary transition">Contact</a>
     </div>
   </nav>
 
@@ -53,7 +62,7 @@
         <a href="#menu" class="bg-primary hover:bg-primary-dark text-white px-8 py-3 rounded-lg font-semibold transition">
           View Menu
         </a>
-        <a href="#contact" class="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-semibold transition border border-white/30">
+        <a href="#location" class="bg-white/10 hover:bg-white/20 text-white px-8 py-3 rounded-lg font-semibold transition border border-white/30">
           Get Directions
         </a>
       </div>
@@ -192,11 +201,11 @@
       <div class="grid md:grid-cols-2 gap-12 items-center">
         <div>
           <h2 class="text-3xl md:text-4xl font-bold mb-6">About Mama Rosa's Kitchen</h2>
-          <p class="text-stone-600 mb-4">Mama Rosa's Kitchen has been serving authentic Italian cuisine to the Springfield community for nearly four decades. What started as a small family restaurant has grown into a beloved local institution.</p>
+          <p class="text-stone-600 mb-4">Mama Rosa's Kitchen has been serving authentic Italian cuisine to the Springfield community for over four decades. What started as a small family restaurant has grown into a beloved local institution.</p>
           <p class="text-stone-600 mb-6">Every dish is made with love using recipes passed down through generations, fresh ingredients, and the same passion that Mama Rosa brought to her own kitchen.</p>
           <div class="flex gap-4">
             <div class="text-center">
-              <div class="text-3xl font-bold text-primary">38+</div>
+              <div class="text-3xl font-bold text-primary">40+</div>
               <div class="text-sm text-stone-500">Years Open</div>
             </div>
             <div class="text-center">
@@ -206,7 +215,7 @@
           </div>
         </div>
         <div class="relative">
-          <img src="assets/about.jpg" alt="About Mama Rosa's Kitchen" class="rounded-xl shadow-lg w-full">
+          <img src="assets/about.svg" alt="About Mama Rosa's Kitchen" class="rounded-xl shadow-lg w-full">
         </div>
       </div>
     </div>
@@ -243,7 +252,7 @@
         </div>
 
         <!-- Location -->
-        <div class="bg-white rounded-xl p-8 shadow-sm">
+        <div id="location" class="bg-white rounded-xl p-8 shadow-sm">
           <h3 class="text-xl font-bold mb-6 flex items-center gap-2">
             <svg class="w-6 h-6 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"></path>
@@ -265,7 +274,8 @@
       <!-- Map Embed -->
       <div class="mt-8 rounded-xl overflow-hidden shadow-sm">
         <iframe 
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12..." 
+          title="Map to Mama Rosa's Kitchen"
+          src="https://maps.google.com/maps?q=Springfield,+IL+62701&z=14&output=embed" 
           width="100%" 
           height="350" 
           style="border:0;" 
@@ -289,7 +299,7 @@
           </svg>
           (555) 123-4567
         </a>
-        <a href="mailto:hello@mamarosas.com" class="bg-white/10 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition border border-white/30 flex items-center justify-center gap-2">
+        <a href="mailto:hello@example.com" class="bg-white/10 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-white/20 transition border border-white/30 flex items-center justify-center gap-2">
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path>
           </svg>
@@ -305,7 +315,7 @@
       <div class="grid md:grid-cols-3 gap-8">
         <div>
           <div class="flex items-center gap-3 mb-4">
-            <img src="assets/logo.png" alt="Mama Rosa's Kitchen" class="h-10 w-10 rounded-full object-cover">
+            <img src="assets/logo.svg" alt="Mama Rosa's Kitchen" class="h-10 w-10 rounded-full object-cover">
             <span class="font-bold text-xl">Mama Rosa's Kitchen</span>
           </div>
           <p class="text-stone-400">Authentic Italian comfort food since 1985</p>
@@ -314,7 +324,7 @@
           <h4 class="font-bold mb-4">Contact</h4>
           <p class="text-stone-400 mb-2">123 Main Street, Springfield, IL 62701</p>
           <p class="text-stone-400 mb-2">(555) 123-4567</p>
-          <p class="text-stone-400">hello@mamarosas.com</p>
+          <p class="text-stone-400">hello@example.com</p>
         </div>
         <div>
           <h4 class="font-bold mb-4">Hours</h4>
@@ -324,7 +334,7 @@
         </div>
       </div>
       <div class="border-t border-stone-800 mt-8 pt-8 text-center text-stone-500 text-sm">
-        &copy; 2025 Mama Rosa's Kitchen. All rights reserved.
+        &copy; 2026 Mama Rosa's Kitchen. Demo site: not a real restaurant.
       </div>
     </div>
   </footer>
